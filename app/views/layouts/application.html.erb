@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Meu Portfólio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+  </head>
+
+  <body data-theme="light">
+    <header>
+      <nav>
+    <a href="/">Home</a> |
+    <a href="/sobre">Sobre</a> |
+    <a href="/projetos">Projetos</a> |
+    <a href="/contato">Contato</a>
+       <!-- BOTÃO DARK / LIGHT -->
+    <button id="toggleTheme()" style="margin-left:15px;">
+      🌙
+    </button>
+  </nav>
+    </header>
+
+    <main>
+      <%= yield %>
+    </main>
+
+    <footer>
+      <p>© <%= Time.now.year %> - Seu Nome</p>
+    </footer>
+  </body>
+</html>

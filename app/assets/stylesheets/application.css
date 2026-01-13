@@ -1,0 +1,44 @@
+/* ===== VARIÁVEIS DE TEMA ===== */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --header-bg: #f5f5f5;
+  --card-bg: #eeeeee;
+}
+
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --header-bg: #1e1e1e;
+  --card-bg: #2a2a2a;
+}
+
+/* ===== ESTILO GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
+
+header, footer {
+  background: var(--header-bg);
+  padding: 15px;
+}
+
+nav a {
+  color: var(--text-color);
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+main {
+  padding: 20px;
+}
+
